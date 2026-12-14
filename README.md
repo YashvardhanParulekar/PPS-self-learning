@@ -1,682 +1,238 @@
 
-# 💻 PROGRAMMING THROUGH PROBLEM SOLVING (PPS)
-## SELF-LEARNING MODULE – C PROGRAMMING & PROBLEM SOLVING
+<div align="center">
 
-Welcome to my **PPS Self-Learning Module** repository. This project demonstrates practical implementation of C programming concepts, AI-assisted debugging, file handling, iterative programming, and GitHub version control.
+# <span style="color:#06B6D4">Programming Through Problem Solving</span>
 
-The objective is to develop strong programming fundamentals through practical assignments, error analysis, code correction, and systematic documentation.
+## 💻 PPS | Self-Learning Module
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1300&color=06B6D4&center=true&vCenter=true&width=760&height=40&lines=C+Programming+%7C+Debugging+%7C+Logic;File+Handling+%26+Record+Management;AI-Assisted+Code+Improvement;Problem+Solving+Through+Programming" alt="PPS Programming Topics"/>
+
+[![Language](https://img.shields.io/badge/Language-C-00599C?style=for-the-badge&logo=c)](https://en.wikipedia.org/wiki/C_(programming_language))
+[![IDE](https://img.shields.io/badge/IDE-Dev--C%2B%2B-2563EB?style=for-the-badge)](https://www.bloodshed.net/)
+[![Platform](https://img.shields.io/badge/Platform-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/)
+[![Year](https://img.shields.io/badge/Academic_Year-2026--27-0891B2?style=for-the-badge)](https://github.com/)
+
+</div>
 
 ---
 
-# 🧑‍🎓 STUDENT DETAILS
+## <span style="color:#06B6D4">🧑‍🎓 Student Profile</span>
 
 | Particulars | Details |
-|---|---|
+|:---|:---|
 | **Student Name** | Yashvardhan Parulekar |
 | **Roll Number** | 75 |
-| **Course** | B.Tech – Artificial Intelligence and Machine Learning |
-| **Subject** | Programming Through Problem Solving (PPS) |
-| **College** | D. Y. Patil College of Engineering and Technology |
-| **Academic Year** | 2026–2027 |
-| **Programming Language** | C |
+| **Department** | Artificial Intelligence and Machine Learning (AIML) |
+| **Institution** | D. Y. Patil College of Engineering and Technology |
+| **Academic Year** | 2026–27 |
+| **Subject** | Programming Through Problem Solving |
 
 ---
 
-# 🎯 PROJECT OBJECTIVES
+## <span style="color:#06B6D4">📘 About This Repository</span>
 
-- Understand the fundamentals of C programming.
-- Identify and correct syntax and logical errors.
-- Understand infinite loops and loop termination.
-- Explore AI-assisted programming and debugging.
-- Implement file input/output operations.
-- Store and retrieve multiple student records.
-- Understand GitHub repositories and version control.
-- Develop professional programming documentation.
+This repository documents the practical implementation of the **PPS Self-Learning Module**, focusing on C programming, debugging methodologies and file management.
 
----
-
-# 📚 ASSIGNMENT 1 – USING AI AS A CODING TUTOR
-
-**Objective:** To use AI tools such as ChatGPT and Claude to identify, analyse, and correct common programming errors.
-
-## 1(A) Syntax Error Debugging
-
-### Original Code (Incorrect)
-
-```c
-#include <stdio.h>
-
-int main() {
-    int age
-
-    printf("Enter your age: ");
-    scanf("%d", age);
-
-    printf("Your age is %d\n", age);
-
-    return 0;
-}
-```
-
-### Errors Identified
-
-1. Missing semicolon after `int age`.
-2. Incorrect use of `scanf()`.
-3. Missing address operator `&` before the variable.
-
-### Corrected Code
-
-```c
-#include <stdio.h>
-
-int main() {
-    int age;
-
-    printf("Enter your age: ");
-    scanf("%d", &age);
-
-    printf("Your age is %d\n", age);
-
-    return 0;
-}
-```
-
-### Explanation
-
-- Added the missing semicolon.
-- Used `&age` to pass the memory address of the variable.
-- Corrected the input operation.
-
-### Expected Output
-
-```text
-Enter your age: 18
-Your age is 18
-```
-
-**Learning Outcome:** Understood variable declarations, syntax rules, and address operators.
+**Key Highlights:**
+- AI-assisted identification and resolution of programming errors.
+- Syntax, logical and iterative control-flow corrections.
+- File input/output operations and record management.
+- Structured code documentation and GitHub version control.
 
 ---
 
-## 1(B) Logical Error Debugging
+## <span style="color:#8B5CF6">🗂️ Assignment Overview</span>
 
-### Original Code (Incorrect)
-
-```c
-#include <stdio.h>
-
-int main() {
-    int marks = 35;
-
-    printf("Checking student result...\n");
-
-    if (marks = 40) {
-        printf("Student has passed!\n");
-    } else {
-        printf("Student has failed.\n");
-    }
-
-    return 0;
-}
-```
-
-### Errors Identified
-
-1. Assignment operator `=` used instead of a comparison operator.
-2. The value of `marks` gets modified.
-3. The condition evaluates as true because 40 is non-zero.
-4. The program produces an incorrect result.
-
-### Corrected Code
-
-```c
-#include <stdio.h>
-
-int main() {
-    int marks = 35;
-
-    printf("Checking student result...\n");
-
-    if (marks >= 40) {
-        printf("Student has passed!\n");
-    } else {
-        printf("Student has failed.\n");
-    }
-
-    return 0;
-}
-```
-
-### Explanation
-
-- Replaced the incorrect assignment operation with `>=`.
-- Implemented the correct passing condition.
-- Students scoring 40 or above are considered passed.
-
-### Expected Output
-
-```text
-Checking student result...
-Student has failed.
-```
-
-**Learning Outcome:** Understood assignment operators, relational operators, and conditional statements.
+| Assignment | Topic | Implementation | Source File |
+|:---:|:---|:---|:---|
+| **1A** | Syntax Error | Corrected declaration and input statements | `assignment1_a.c` |
+| **1B** | Logical Error | Replaced assignment with relational comparison | `assignment1_b.c` |
+| **1C** | Infinite Loop | Rectified counter increment and termination logic | `assignment1_c.c` |
+| **2** | File Handling | Implemented student data writing and retrieval | `assignment2.c` |
+| **3** | Multiple Records | Managed three student records using loops | `assignment3.c` |
+| **4** | GitHub | Established repository and project documentation | `README.md` |
+| **5** | AI Documentation | Incorporated explanatory comments into code | `assignment5.c` |
 
 ---
 
-## 1(C) Infinite Loop Debugging
+## <span style="color:#DC2626">🧩 Assignment 1 — AI-Assisted Debugging</span>
 
-### Original Code (Incorrect)
+Identifying and resolving three fundamental programming errors using AI-assisted analysis.
 
-```c
-#include <stdio.h>
+### 1A — Syntax Error
 
-int main() {
-    int count = 5;
+**File:** `assignment1_a.c`
 
-    printf("Starting countdown:\n");
-
-    while (count > 0) {
-        printf("Count: %d\n", count);
-        count++;
-    }
-
-    printf("Done!\n");
-
-    return 0;
-}
-```
-
-### Errors Identified
-
-1. The counter starts at 5.
-2. The loop checks whether the counter is greater than zero.
-3. The increment operator continuously increases the counter.
-4. The termination condition is never reached during normal execution.
-
-### Corrected Code
+| Error Identified | Correction Implemented |
+|:---|:---|
+| Missing semicolon and incorrect `scanf()` argument | Added `;` and passed `&age` to `scanf()` |
 
 ```c
-#include <stdio.h>
+// Incorrect
+int age
+scanf("%d", age);
 
-int main() {
-    int count = 5;
+// Corrected
+int age;
+scanf("%d", &age);
+```
 
-    printf("Starting countdown:\n");
+### 1B — Logical Error
 
-    while (count > 0) {
-        printf("Count: %d\n", count);
-        count--;
-    }
+**File:** `assignment1_b.c`
 
-    printf("Done!\n");
+| Error Identified | Correction Implemented |
+|:---|:---|
+| Assignment operator (`=`) used instead of comparison | Replaced with relational operator (`>=`) |
 
-    return 0;
+```c
+// Incorrect
+if (marks = 40)
+
+// Corrected
+if (marks >= 40)
+```
+
+### 1C — Infinite Loop
+
+**File:** `assignment1_c.c`
+
+| Error Identified | Correction Implemented |
+|:---|:---|
+| Counter increment prevented loop termination | Replaced `count++` with `count--` |
+
+```c
+// Incorrect
+while (count > 0) {
+    count++;
+}
+
+// Corrected
+while (count > 0) {
+    count--;
 }
 ```
-
-### Explanation
-
-- Replaced `count++` with `count--`.
-- The counter decreases after each iteration.
-- The loop terminates when the counter reaches zero.
-
-### Expected Output
-
-```text
-Starting countdown:
-Count: 5
-Count: 4
-Count: 3
-Count: 2
-Count: 1
-Done!
-```
-
-**Learning Outcome:** Understood loop control, decrement operators, and termination conditions.
 
 ---
 
-# 📂 ASSIGNMENT 2 – WRITING AND READING YOUR FIRST FILE
+## <span style="color:#0EA5E9">📁 Assignment 2 — File Input and Output</span>
 
-## Program 2: Basic File Handling
+**Source:** `assignment2.c`
 
-**Objective:** To create a C program that accepts student information, stores it in a text file, and retrieves the stored information.
+Implemented a file-handling program to store and retrieve student information through `student.txt`.
 
-### Source Code – assignment2.c
-
-```c
-#include <stdio.h>
-
-int main() {
-    int rollNo;
-    char name[50];
-
-    // Open file in write mode
-    FILE *file = fopen("student.txt", "w");
-
-    if (file == NULL) {
-        printf("Error opening file for writing!\n");
-        return 1;
-    }
-
-    // Accept student information
-    printf("Enter Roll Number: ");
-    scanf("%d", &rollNo);
-
-    printf("Enter Name: ");
-    scanf("%49s", name);
-
-    // Write information into the file
-    fprintf(file, "Roll Number: %d\nName: %s\n",
-            rollNo, name);
-
-    // Close the file
-    fclose(file);
-
-    printf("Data successfully written to student.txt!\n\n");
-
-    // Reopen file in read mode
-    file = fopen("student.txt", "r");
-
-    if (file == NULL) {
-        printf("Error opening file for reading!\n");
-        return 1;
-    }
-
-    // Read and display stored information
-    printf("--- Reading from student.txt ---\n");
-
-    char buffer[100];
-
-    while (fgets(buffer, sizeof(buffer), file) != NULL) {
-        printf("%s", buffer);
-    }
-
-    // Close the file
-    fclose(file);
-
-    return 0;
-}
-```
-
-### Explanation
-
-1. `FILE *file` creates a file pointer.
-2. `fopen()` opens the file.
-3. `"w"` represents write mode.
-4. `fprintf()` writes student information.
-5. `fclose()` closes the file.
-6. `"r"` opens the file in read mode.
-7. `fgets()` retrieves the stored information.
-
-### Expected Output
-
-```text
-Enter Roll Number: 75
-Enter Name: Yashvardhan
-
-Data successfully written to student.txt!
-
---- Reading from student.txt ---
-Roll Number: 75
-Name: Yashvardhan
-```
-
-### Important Functions
-
-| Function | Purpose |
-|---|---|
+| Function | Application |
+|:---|:---|
 | `fopen()` | Opens or creates a file |
-| `fprintf()` | Writes formatted information |
-| `fgets()` | Reads a line from a file |
-| `fscanf()` | Reads formatted information |
-| `fclose()` | Closes an opened file |
+| `scanf()` | Accepts student information |
+| `fprintf()` | Writes formatted data |
+| `fgets()` | Retrieves stored text |
+| `fclose()` | Closes the file safely |
 
-### Learning Outcome
-
-Learned file creation, writing, reading, file pointers, and persistent data storage.
+**Outcome:** Successfully demonstrated persistent data storage and retrieval using standard C file-handling functions.
 
 ---
 
-# 📂 ASSIGNMENT 3 – STORING MULTIPLE RECORDS IN A FILE
+## <span style="color:#EA580C">🧾 Assignment 3 — Multiple Record Management</span>
 
-## Program 3: Multiple Student Record Management
+**Source:** `assignment3.c`
 
-**Objective:** To accept, store, and retrieve information belonging to three students using loops and file handling.
+Developed a loop-based program to accept and store three student records in `class_records.txt`.
 
-### Source Code – assignment3.c
+**Implementation Highlights:**
+- Initialised record count using `n = 3`.
+- Utilised a `for` loop for repetitive data entry.
+- Captured roll number, name and marks.
+- Stored records using `fprintf()`.
+- Retrieved information using `fgets()`.
 
-```c
-#include <stdio.h>
-
-int main() {
-    int n = 3;
-    int rollNo;
-    char name[50];
-    float marks;
-
-    // Open file in write mode
-    FILE *file = fopen("class_records.txt", "w");
-
-    if (file == NULL) {
-        printf("Error opening file for writing!\n");
-        return 1;
-    }
-
-    printf("--- Enter Details for %d Students ---\n", n);
-
-    // Accept details of three students
-    for (int i = 0; i < n; i++) {
-
-        printf("\nStudent %d:\n", i + 1);
-
-        printf("Enter Roll Number: ");
-        scanf("%d", &rollNo);
-
-        printf("Enter Name: ");
-        scanf("%49s", name);
-
-        printf("Enter Marks: ");
-        scanf("%f", &marks);
-
-        // Store information in the file
-        fprintf(file,
-                "Roll: %d | Name: %s | Marks: %.2f\n",
-                rollNo, name, marks);
-    }
-
-    // Close file after writing
-    fclose(file);
-
-    printf("\nAll 3 records successfully written to class_records.txt!\n\n");
-
-    // Reopen file in read mode
-    file = fopen("class_records.txt", "r");
-
-    if (file == NULL) {
-        printf("Error opening file for reading!\n");
-        return 1;
-    }
-
-    printf("--- Reading Records from class_records.txt ---\n");
-
-    char buffer[150];
-
-    // Read records until the end of the file
-    while (fgets(buffer, sizeof(buffer), file) != NULL) {
-        printf("%s", buffer);
-    }
-
-    // Close the file
-    fclose(file);
-
-    return 0;
-}
-```
-
-### Explanation
-
-- A `for` loop accepts information for three students.
-- `fprintf()` stores each student's record.
-- All records are saved in `class_records.txt`.
-- The file is reopened in read mode.
-- `fgets()` retrieves records line by line.
-- A `while` loop displays all stored information.
-
-### Expected Output
-
-```text
---- Enter Details for 3 Students ---
-
-Student 1:
-Enter Roll Number: 75
-Enter Name: Yashvardhan
-Enter Marks: 85
-
-Student 2:
-Enter Roll Number: 76
-Enter Name: Rahul
-Enter Marks: 90
-
-Student 3:
-Enter Roll Number: 77
-Enter Name: Amit
-Enter Marks: 88
-
-All 3 records successfully written to class_records.txt!
-
---- Reading Records from class_records.txt ---
-Roll: 75 | Name: Yashvardhan | Marks: 85.00
-Roll: 76 | Name: Rahul | Marks: 90.00
-Roll: 77 | Name: Amit | Marks: 88.00
-```
-
-### Learning Outcome
-
-Understood iterative programming, multiple-record management, sequential file storage, and file retrieval.
+**Outcome:** Demonstrated efficient handling of multiple records through iterative programming and file operations.
 
 ---
 
-# 🤖 ASSIGNMENT 5 – AI CODE DOCUMENTATION AND FINAL INTEGRATION
+## <span style="color:#16A34A">🌐 Assignment 4 — GitHub Repository</span>
 
-## Program 5: Fully Commented File-Handling Program
+Organised and published the assignment files through GitHub, establishing a structured environment for source-code management and project documentation.
 
-**Objective:** To improve source-code readability and maintainability using AI-assisted code documentation.
-
-### AI Prompt Used
-
-"Please add clear, professional, line-by-line comments to this C file-handling code so a beginner engineering student can easily understand every function like fopen, fprintf, fgets, and fclose."
-
-### Source Code – assignment5.c
-
-```c
-#include <stdio.h>
-
-int main() {
-
-    // Declare variables for student information
-    int n = 3;
-    int rollNo;
-    char name[50];
-    float marks;
-
-    // Open the file in write mode
-    FILE *file = fopen("class_records.txt", "w");
-
-    // Check whether the file opened successfully
-    if (file == NULL) {
-        printf("Error opening file for writing!\n");
-        return 1;
-    }
-
-    // Display the number of student records
-    printf("--- Enter Details for %d Students ---\n", n);
-
-    // Accept information for three students
-    for (int i = 0; i < n; i++) {
-
-        printf("\nStudent %d:\n", i + 1);
-
-        // Accept roll number
-        printf("Enter Roll Number: ");
-        scanf("%d", &rollNo);
-
-        // Accept student name
-        printf("Enter Name: ");
-        scanf("%49s", name);
-
-        // Accept student marks
-        printf("Enter Marks: ");
-        scanf("%f", &marks);
-
-        // Write the record into the file
-        fprintf(file,
-                "Roll: %d | Name: %s | Marks: %.2f\n",
-                rollNo, name, marks);
-    }
-
-    // Close the file after writing
-    fclose(file);
-
-    printf("\nAll 3 records successfully written to class_records.txt!\n\n");
-
-    // Reopen the file in read mode
-    file = fopen("class_records.txt", "r");
-
-    // Check whether the file opened successfully
-    if (file == NULL) {
-        printf("Error opening file for reading!\n");
-        return 1;
-    }
-
-    // Display the reading section heading
-    printf("--- Reading Records from class_records.txt ---\n");
-
-    // Declare a buffer to temporarily store each line
-    char buffer[150];
-
-    // Read the file line by line until EOF
-    while (fgets(buffer, sizeof(buffer), file) != NULL) {
-
-        // Display the retrieved record
-        printf("%s", buffer);
-    }
-
-    // Close the file after reading
-    fclose(file);
-
-    // Return zero to indicate successful execution
-    return 0;
-}
-```
-
-### Improvements and Corrections
-
-1. Added meaningful comments throughout the program.
-2. Improved indentation and code organisation.
-3. Used correct variable addresses in `scanf()`.
-4. Included file-opening error checks.
-5. Used appropriate file modes.
-6. Ensured that files are closed after operations.
-7. Used bounded string input with `%49s`.
-8. Improved overall code readability.
-
-### Expected Output
-
-```text
---- Enter Details for 3 Students ---
-
-Student 1:
-Enter Roll Number: 75
-Enter Name: Yashvardhan
-Enter Marks: 85
-
-Student 2:
-Enter Roll Number: 76
-Enter Name: Rahul
-Enter Marks: 90
-
-Student 3:
-Enter Roll Number: 77
-Enter Name: Amit
-Enter Marks: 88
-
-All 3 records successfully written to class_records.txt!
-
---- Reading Records from class_records.txt ---
-Roll: 75 | Name: Yashvardhan | Marks: 85.00
-Roll: 76 | Name: Rahul | Marks: 90.00
-Roll: 77 | Name: Amit | Marks: 88.00
-```
-
-### Learning Outcome
-
-Understood the importance of AI-assisted documentation, code readability, debugging, and maintainable programming practices.
+| Component | Details |
+|:---|:---|
+| Repository | `PPS-Self-Learning` |
+| Visibility | Public |
+| Documentation | `README.md` |
+| Version Control | Git |
+| Source Files | C programming assignments |
 
 ---
 
-# 🛠️ TECHNOLOGIES AND TOOLS USED
+## <span style="color:#9333EA">🤖 Assignment 5 — AI-Based Code Documentation</span>
 
-| Technology / Tool | Purpose |
-|---|---|
-| C Programming Language | Program development |
-| ChatGPT / Claude | AI-assisted debugging and documentation |
-| Programiz | Online C compilation |
-| OnlineGDB | Code execution and testing |
-| Visual Studio Code | Source-code editing |
-| GitHub | Repository management |
-| Markdown | Documentation |
+**Source:** `assignment5.c`
+
+Enhanced the Assignment 3 program with meaningful comments and structured explanations.
+
+**Documentation Covers:**
+- Variable declarations and initialisation.
+- File opening modes and operations.
+- Input collection and record processing.
+- Formatted data writing and retrieval.
+- Loop execution and file termination.
+
+**Outcome:** Improved source-code readability, maintainability and conceptual understanding.
 
 ---
 
-# 📁 REPOSITORY STRUCTURE
+## <span style="color:#0891B2">⚙️ Development Environment</span>
+
+| Tool | Purpose |
+|:---|:---|
+| C Language | Core programming |
+| Dev-C++ | Code development and execution |
+| GCC | Compilation |
+| Git | Version management |
+| GitHub | Repository hosting |
+| AI Tools | Debugging and documentation |
+
+**Execution:** Open the required `.c` file in Dev-C++ and select **Execute → Compile & Run (F11)**.
+
+---
+
+## <span style="color:#7C3AED">📂 Repository Structure</span>
 
 ```text
 PPS-Self-Learning/
 │
-├── README.md
-│
 ├── assignment1_a.c
 ├── assignment1_b.c
 ├── assignment1_c.c
-│
 ├── assignment2.c
-│
 ├── assignment3.c
-│
-└── assignment5.c
+├── assignment5.c
+└── README.md
 ```
 
 ---
 
-# 📖 KEY TECHNICAL CONCEPTS LEARNED
+## <span style="color:#06B6D4">🎯 Learning Outcomes</span>
 
-1. Variables and data types.
-2. Input and output functions.
-3. Conditional statements.
-4. Assignment and relational operators.
-5. For loops and while loops.
-6. Increment and decrement operators.
-7. File pointers.
-8. File opening and closing.
-9. Reading and writing text files.
-10. Error identification and debugging.
-11. AI-assisted programming.
-12. GitHub commits and version control.
-13. Source-code documentation.
+- Strengthened programming logic and analytical thinking.
+- Developed proficiency in debugging and error resolution.
+- Acquired practical knowledge of file management.
+- Understood iterative structures and conditional execution.
+- Improved code documentation and repository management.
 
 ---
 
-# 📸 PROJECT VERIFICATION AND SUBMISSION
+<div align="center">
 
-The final submission includes:
+## <span style="color:#06B6D4">🚀 Learning Through Programming</span>
 
-- Corrected source codes for Assignment 1.
-- AI prompts and explanations of identified errors.
-- Assignment 2 source code and execution screenshots.
-- Assignment 3 source code and execution screenshots.
-- GitHub repository homepage screenshot.
-- GitHub commit history screenshot.
-- Fully commented Assignment 5 source code.
-- Successful program execution screenshots.
-- Final learning reflection.
+**Yashvardhan Parulekar | AIML | 2026–27**
 
----
+<img src="https://img.shields.io/badge/Developed%20With-C%20Programming-00599C?style=flat-square&logo=c"/>
+<img src="https://img.shields.io/badge/Hosted%20On-GitHub-181717?style=flat-square&logo=github"/>
 
-# 🎓 CONCLUSION AND LEARNING REFLECTION
+*Building logic. Refining skills. Creating solutions.*
 
-This self-learning module provided valuable practical exposure to fundamental C programming concepts and structured problem-solving techniques.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0891B2,100:7C3AED" alt="Footer"/>
 
-Through the debugging assignments, I developed an understanding of syntax errors, logical errors, and infinite loops. The file-handling assignments introduced me to persistent data storage and the management of multiple student records using iterative structures.
-
-Furthermore, AI-assisted documentation demonstrated how artificial intelligence can support code comprehension, debugging, and maintainability. Working with GitHub also introduced me to repository management, version control, and professional software documentation practices.
-
-Overall, this module strengthened my programming fundamentals and provided a practical foundation for future development in computer science and artificial intelligence.
-
----
-
-**Project:** PPS Self-Learning Module  
-**Student:** Yashvardhan Parulekar  
-**Roll Number:** 75  
-**Academic Year:** 2026–2027
+</div>
